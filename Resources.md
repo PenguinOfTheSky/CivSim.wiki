@@ -2,24 +2,24 @@
 
 As of now CivSim has six main resources, they include:
 
-* ##Shines
+* ## Shines
 
 ***
 
-* ##Lumber
+* ## Lumber
 
 ***
 
-*##Gold
+* ## Gold
 
 ***
 
-*##Population
+* ## Population
 
 ***
 
-*##Morale
+* ## Morale
 
 ***
 
-*##Land
+* ## Land
