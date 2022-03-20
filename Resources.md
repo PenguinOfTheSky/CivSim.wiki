@@ -4,7 +4,6 @@ As of now CivSim has six main resources, they include:
 
 * ##Shines
 
-
 ***
 
 * ##Lumber
